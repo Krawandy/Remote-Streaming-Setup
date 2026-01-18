@@ -1,0 +1,30 @@
+# Sunshine Configuration Template
+# Power-Ubuntu (PoBuntu) Host
+
+# Web UI
+sunshine_name = Power-Ubuntu
+origin_web_ui_allowed = lan
+
+# Encoder Settings (adjust for your GPU)
+encoder = nvenc  # Use 'vaapi' for AMD, 'nvenc' for NVIDIA
+min_fps_factor = 1
+min_bitrate = 500
+max_fps = 60
+
+# Audio
+audio_sink = 
+virtual_sink = 
+
+# Network
+port = 47989
+pkey = 
+cert = 
+
+# Security
+username = admin
+password = <SET-VIA-WEB-UI>
+
+# Advanced
+channels = 5
+fec_percentage = 20
+qp = 28
